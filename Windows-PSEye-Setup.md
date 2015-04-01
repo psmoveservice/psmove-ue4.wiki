@@ -73,4 +73,10 @@ Opening controller 0
 Calibrating controller 0...[PSMOVE DEBUG] Dimming: 1.00, H: 132.00, S: 166.00, V: 240.00
 color mappings saved.
 OK, auto_update_leds is enabled
+x:     226.00, y:     172.00, r:      39.41
+x:     223.00, y:     189.00, r:      39.47
+x:     220.00, y:     200.00, r:      39.57
+x:     218.00, y:     202.00, r:      39.69
+x:     219.00, y:     196.00, r:      40.21
+x:     224.00, y:     184.00, r:      40.77
 ```
