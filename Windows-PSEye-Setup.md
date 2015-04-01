@@ -46,3 +46,31 @@ Your device manager should update. You should now have a new category called "li
 ### Testing
 
 In this repository's `Binaries\Win64` folder you should find a program called `test_capture_performance`. This will capture a bunch of images from the camera. Ignore its timer and fps calculation. Look in the folder in which the program resides and it should have created a bunch of image files.
+
+If you have the PSMove controller paired and connected then please try test_tracker. Here is the output when I run it:
+
+```
+D:\psmove-ue4\Binaries\Win64>test_tracker
+### Found 1 controllers.
+Trying to init PSMoveTracker...[PSMOVE DEBUG] Starting tracker with camera 0
+[PSMOVE DEBUG] tracker->cc = camera_control_new(0)
+[PSMOVE DEBUG] camera_control.c: Starting camera control with PS3EYEDriver
+libusb: error [init_device] device '\\.\USB#VID_0B05&PID_17CB#5CF370645410' is no longer connected!
+[PSMOVE DEBUG] camera_control.c: Found 1 PS Eye cameras
+[PSMOVE DEBUG] camera_control.c: Opening ps3eye 0
+Warning: No lens calibration files found.
+color mappings restored.
+[PSMOVE DEBUG] Exposure: 32768.00, Luminance: 110.76
+[PSMOVE DEBUG] Exposure: 16384.50, Luminance: 66.82
+[PSMOVE DEBUG] Exposure: 8192.75, Luminance: 39.83
+[PSMOVE DEBUG] Exposure: 4096.88, Luminance: 25.38
+[PSMOVE DEBUG] Exposure: 2048.94, Luminance: 17.61
+[PSMOVE DEBUG] Exposure: 1024.97, Luminance: 13.52
+[PSMOVE DEBUG] Exposure: 1536.95, Luminance: 15.68
+OK
+Opening controller 0
+[PSMOVE DEBUG] Current host: 5c:f3:70:64:54:10
+Calibrating controller 0...[PSMOVE DEBUG] Dimming: 1.00, H: 132.00, S: 166.00, V: 240.00
+color mappings saved.
+OK, auto_update_leds is enabled
+```
