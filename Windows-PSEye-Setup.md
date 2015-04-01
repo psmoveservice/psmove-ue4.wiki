@@ -1,5 +1,5 @@
 
-This plugin uses a custom build of the [psmoveapi]() that relies on the [PS3EYEDriver wrapper]() around [libusb](). For this plugin to work you will need to use a PSEye camera and that camera will have to be installed on your system using libusb.
+This plugin uses a custom build of the [psmoveapi](https://github.com/cboulay/psmoveapi) that relies on the [PS3EYEDriver wrapper](https://github.com/cboulay/PS3EYEDriver) around [libusb](http://libusb.info/). For this plugin to work you will need to use a PSEye camera and that camera will have to be installed on your system using libusb.
 
 ### Starting with a blank slate
 
