@@ -49,7 +49,7 @@ Ugh. I hope to remove this in the future. For now you have to make an entry into
 
 ### Testing
 
-In this repository's `Binaries\Win64` folder you should find a program called `ps3eye_sdl.exe`. If your camera is setup properly then this should show you the images from the camera at 320x240@~180Hz
+In this repository's `Binaries\Win64` folder you should find a program called `ps3eye_sdl.exe`. If your camera is setup properly then this should show you the images from the camera at 320x240@~187Hz
 
 If you have the PSMove controller paired and connected then please try test_tracker. Here is the output when I run it:
 
