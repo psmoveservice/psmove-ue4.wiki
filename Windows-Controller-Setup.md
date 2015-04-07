@@ -85,3 +85,8 @@ Some users report difficulty connecting their controllers or keeping their contr
 Once paired and connected, run `Binaries\Win64\magnetometer_calibration.exe` and follow the onscreen instructions. If this works then your controller is paired and connected successfully.
 
 Try running `Binaries\Win64\test_tracker.exe` to verify that the camera and LED are working together.
+
+
+# Notes
+
+Holding the controller's PS button for 10 seconds does not seem to trigger a disconnect in Windows. If you try to run any PSMove applications after you have disconnected in this way then they will identify a PSMove controller is connected and will proceed to run but will eventually fail. The easiest way to fix this is to reboot; maybe restarting the bluetooth service also works.
