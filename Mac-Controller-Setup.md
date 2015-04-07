@@ -1,7 +1,13 @@
-In the `Binaries\Mac` folder you'll find some tools.
-Plug your PSMove controller in to the computer via USB then run `psmovepair` to pair your PSMove controller to your computer.
-Then disconnect the USB cable and press the PS button on the controller to connect to the computer.
-Run `test_tracker` to test that the camera and controller are working properly.
-Run `magnetometer_calibration` to calibrate the magnetometer.
+The PSEye camera should not require any effort to get it to work.
 
-In the future, you will only have to press the PS button to connect.
+Your computer must have a Bluetooth radio. The PSMove controller has to be paired to the computer's Bluetooth radio. 
+
+1. Plug the controller into the PC by USB.
+2. Run `Binaries\Mac\psmovepair`
+3. When prompted, disconnect the USB and press the PS button.
+
+That's it. You are connected. In the future (i.e., after reboot) you should not have to run psmovepair again, simply pressing the PS button on the controller should connect you.
+
+Run `Binaries\Mac\magnetometer_calibration`
+
+Test that the controller and camera are working together by running `Binaries\Mac\test_tracker`
