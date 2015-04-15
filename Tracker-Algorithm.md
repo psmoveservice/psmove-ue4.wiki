@@ -1,1 +1,1 @@
-![](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/MoveTracker.PNG)
+![](https://raw.githubusercontent.com/cboulay/psmove-ue4/master/wiki_pics/MoveTracker.png)
