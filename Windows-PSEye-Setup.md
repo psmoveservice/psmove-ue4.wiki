@@ -43,10 +43,6 @@ Your device manager should update. You should now have a new category called "li
 
 ![](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/DM_DriverDetails.PNG)
 
-### Modifying the registry
-
-Ugh. I hope to remove this in the future. For now you have to make an entry into your registry for the PSeye camera. This repository's `Binaries\Win64` folder has a ps3eye_settings.reg that you can double-click on to create this entry.
-
 ### Testing
 
 In this repository's `Binaries\Win64` folder you should find a program called `ps3eye_sdl.exe`. If your camera is setup properly then this should show you the images from the camera at 320x240@~187Hz
