@@ -90,3 +90,5 @@ Try running `Binaries\Win64\test_tracker.exe` to verify that the camera and LED 
 # Notes
 
 Holding the controller's PS button for 10 seconds does not seem to trigger a disconnect in Windows. If you try to run any PSMove applications after you have disconnected in this way then they will identify a PSMove controller is connected and will proceed to run but will eventually fail. The easiest way to fix this is to reboot; maybe restarting the bluetooth service also works.
+
+This doesn't seem to work on Windows 8.0, but does on Windows 8.1. You should upgrade anyway, 8.1 has a much better interface than 8.0
