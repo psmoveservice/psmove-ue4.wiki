@@ -2,7 +2,9 @@ Getting the PSMove controller to pair and connect on Windows has traditionally b
 There has been a lot of progress recently in improving this process, but it is not yet streamlined.
 
 Plug the controller into the computer via USB.
-Run `Binaries\Win64\psmove-pair-win.exe` to pair the controller and to attempt connection. During this process you will have to press the PS button on the front of the controller (3-10 times) until the program reports pairing successful. You should now be able to unplug the controller from the USB port and remain connected by bluetooth.
+Run `Binaries\Win64\psmovepair.exe`. This will write the computer's Bluetooth address to the controller but will ultimately fail in establishing the connection. Follow the on-screen instructions but you will be pressing Ctrl+C before the LED is solidly lit.
+
+Then run `Binaries\Win64\psmove-pair-win.exe` to complete the pairing process and to attempt connection. During this process you will have to press the PS button on the front of the controller (3-10 times) until the program reports pairing successful. You should now be able to unplug the controller from the USB port and remain connected by bluetooth. In the future, when you turn on your computer it should not be necessary to run either of these applications again. You should just have to press the PS button on the controller and it will be connected.
 
 Here is the output on my computer:
 
