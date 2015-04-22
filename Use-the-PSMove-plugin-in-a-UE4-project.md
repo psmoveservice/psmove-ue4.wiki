@@ -17,13 +17,17 @@ If you already have a C++-based project, skip to step 3.
 4. Refresh your code project.
     * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file and choose `Generate Visual Studio Project files`.
     * In Mac, still in the editor, click on File->"Refresh XCode Project"
+5. Rebuild your project
+    * In Mac, close the editor.
+    * In Mac, in XCode, make sure the change the build target from iOS to Desktop>DevelopmentEditor
+    * Build/Debug the project. This will launch the editor.
 
 ## Setting the PSMove component in the editor
 
 For example, using the default blank project...
 
-* Move the player start to -200, 0, 0
-* Move the floor to 0, 0, -100 
+* Click on the player start and set its location to -200, 0, 0
+* Similarly, set the floor location to 0, 0, -100 
 * Create a cube
     * Scale it to about 0.05, 0.2, 0.03 (this is likely to change after I figure out rotation)
     * Move the cube to 0, 0, 0
