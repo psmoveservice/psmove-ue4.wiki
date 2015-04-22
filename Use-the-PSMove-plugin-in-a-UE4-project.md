@@ -1,0 +1,58 @@
+## Installing the plugin in a new project
+
+If you already have a C++-based project, skip to step 3.
+
+1. Launch the Unreal Editor
+    * I typically do it from the "Epic Games Launcher"
+2. Create a New Project
+    * It must be a C++ project
+    * Use the "Basic Code" template
+    * No Starter Content
+    * Make a note of where it is storing the project
+    * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and debug the editor.
+    * Leave the editor open for now.
+3. Add the plugin
+    * In your project directory, add a 'Plugins' folder.
+    * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See notes below.
+4. Refresh your code project.
+    * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file and choose `Generate Visual Studio Project files`.
+    * In Mac, still in the editor, click on File->"Refresh XCode Project"
+
+## Setting the PSMove component in the editor
+
+For example, using the default blank project...
+
+* Move the player start to -200, 0, 0
+* Move the floor to 0, 0, -100 
+* Create a cube
+    * Scale it to about 0.05, 0.2, 0.03 (this is likely to change after I figure out rotation)
+    * Move the cube to 0, 0, 0
+    * Make the cube movable
+* To the cube, add a PSMove component.
+    * At this point, you can specify the PSMove ID (controller number), or you can do it from Blueprints later.
+* When the Cube is selected, click on the Blueprint/Add Script button.
+    * At this point, the camera will turn on and the controller will flash to set its brightness.
+    * Make sure the controller is on and in view of the camera. I find it works best from about 1 m away.
+* Edit the blueprint as in the image below
+    * On the left of the blueprint editor, click on the PSMove component to select it.
+    * On the right of the blueprint editor, click on the + next to the event you want to use, e.g., On Data Updated event.
+    * Create a node for Set Actor Location and Rotation
+    * Connect the event Location to the Actor Location, and the event Rotation to the Actor Rotation. Also wire up the execution points.
+* Compile, save, Play!
+
+![BP example](https://github.com/cboulay/psmove-ue4/blob/master/bp.png)
+
+
+## Notes
+
+### Getting the plugin files into your project
+
+Two options:
+
+1. Use git
+    * In a console window in the Plugins folder, run `git clone https://github.com/cboulay/psmove-ue4.git`
+    * Rename the folder. Mac/Linux: `mv psmove-ue4 PSMovePlugin`; Windows: `rename psmove-ue4 PSMovePlugin`
+2. Download the zip
+    * At the bottom of the right column in the main [repository page](https://github.com/cboulay/psmove-ue4) there is a button to "Download ZIP". Click on that and download the file somewhere.
+    * Extract the 'psmove-ue4-master' folder into your project\Plugins\ directory.
+    * Rename the folder to `PSMovePlugin`
