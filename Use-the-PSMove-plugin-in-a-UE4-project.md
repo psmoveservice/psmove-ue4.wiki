@@ -1,3 +1,11 @@
+## Prerequisites
+
+You will need an IDE that works with UE4. In Mac this is XCode (use App Store), in Windows this is [Visual Studio](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx).
+
+If you wish to use Git to stay synchronized with this repository then you will need to install Git too. This is optional and instead you may download the Plugin in zip form (see **Notes** below). I leave it up to you to learn about Git if you so choose.
+
+You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)).
+
 ## Installing the plugin in a new project
 
 If you already have a C++-based project, skip to step 3.
@@ -13,7 +21,7 @@ If you already have a C++-based project, skip to step 3.
     * Leave the editor open for now.
 3. Add the plugin
     * In your project directory, add a 'Plugins' folder.
-    * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See notes below.
+    * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See **Notes** below.
 4. Refresh your code project.
     * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file and choose `Generate Visual Studio Project files`.
     * In Mac, still in the editor, click on File->"Refresh XCode Project"
