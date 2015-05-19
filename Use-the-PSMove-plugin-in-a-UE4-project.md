@@ -34,11 +34,9 @@ If you already have a C++-based project, skip to step 3.
 
 For example, using the default blank project...
 
-* Click on the player start and set its location to -200, 0, 0
-* Similarly, set the floor location to 0, 0, -100 
 * Create a cube
-    * Scale it to about 0.05, 0.2, 0.03 (this is likely to change after I figure out rotation)
-    * Move the cube to 0, 0, 0
+    * Scale it to about 0.05, 0.2, 0.03
+    * Move the cube to 0, 0, 112
     * Make the cube movable
 * To the cube, add a PSMove component.
     * At this point, you can specify the PSMove ID (controller number), or you can do it from Blueprints later.
