@@ -47,6 +47,7 @@ For example, using the default blank project...
     * On the right of the blueprint editor, click on the + next to the event you want to use, e.g., On Data Updated event.
     * Create a node for Set Actor Location and Rotation
     * Connect the event Location to the Actor Location, and the event Rotation to the Actor Rotation. Also wire up the execution points.
+    * I recommend setting the offset around +5, 0, -5. Then, when using an HMD, reset when the sphere is on the bottom middle face of the HMD.
 * Compile, save, Play!
 
 ![BP example](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/bp.png)
