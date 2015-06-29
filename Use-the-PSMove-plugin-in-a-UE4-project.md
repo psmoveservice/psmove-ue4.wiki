@@ -18,17 +18,20 @@ If you already have a C++-based project, skip to step 3.
     * No Starter Content
     * Make a note of where it is storing the project. e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject`
     * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and the editor.
-1. Close the IDE.
+1. Close the IDE (and save changes if asked).
 1. Add the plugin
     * In your project directory (noted above), add a 'Plugins' folder. e.g., `C:\Users\<username>Documents\Unreal Projects\MyProject\Plugins`
     * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See **Notes** below.
 1. Refresh your code project.
-    * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file and choose `Generate Visual Studio Project files`.
+    * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file (e.g., C:\Users\<username>\Documents\Unreal Projects\MyProject\MyProject.uproject`) and choose `Generate Visual Studio Project files`.
     * In Mac, still in the editor, click on File->"Refresh XCode Project"
-`. Rebuild your project
     * In Mac, close the editor.
-    * In Mac, in XCode, make sure the change the build target to Desktop>DevelopmentEditor
-    * Build/Debug the project. This will launch the editor.
+1. Build the project.
+    * Open the project in the IDE (Windows: double-click on (e.g.) MyProject.sln).
+    * Set the build target to Desktop>DevelopmentEditor
+    * Build & Debug the project (Windows: Press F5). This will launch the debug editor.
+
+Assuming the project builds correctly, it should no longer be necessary to build and debug the project, unless you are making changes to C++ code.
 
 ## Setting the PSMove component in the editor
 
@@ -68,4 +71,4 @@ Two options:
     * Rename the folder to `PSMovePlugin`.
     * See below example.
 
-![Project and plugin folders](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/folders.png)
+![Project and plugin folders](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/Folders.png)
