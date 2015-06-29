@@ -41,10 +41,11 @@ For example, using the default blank project...
     * Scale it to about 0.05, 0.2, 0.03
     * Make the cube movable
 * To the cube, add a PSMove component.
-    * At this point, you can specify the PSMove ID (controller number), otherwise you can do it from Blueprints later.
+    * Click on the green `+Add Component` button, type PSMove to search for it, then select the PSMove component.
+    * At this point, you can click on the added PSMove component to specify the PSMove ID (controller number), otherwise you can do it from Blueprints later.
+* Make sure both the PSMove controller and the PSEye camera are on, and the PSMove controller is in view of the camera.
 * When the Cube is selected, click on the Blueprint/Add Script button.
     * At this point, the camera will turn on and the controller will flash.
-    * Make sure the controller is on and in view of the camera. I find it works best from about 1 m away.
 * Edit the blueprint as in the image below
     * On the left of the blueprint editor, click on the PSMove component to select it.
     * On the right of the blueprint editor, click on the + next to the event you want to use, e.g., On Data Updated event.
