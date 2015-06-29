@@ -19,6 +19,7 @@ If you already have a C++-based project, skip to step 3.
     * Make a note of where it is storing the project (5). e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject`
     * Create the project (6)
     * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and the editor.
+    * ![New project](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/NewProject.PNG)
 1. Close the IDE (and save changes if asked).
 1. Add the plugin
     * In your project directory (noted above), add a 'Plugins' folder. e.g., `C:\Users\<username>Documents\Unreal Projects\MyProject\Plugins`
@@ -74,4 +75,4 @@ Two options:
     * Rename the folder to `PSMovePlugin`.
     * See below example.
 
-![Project and plugin folders](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/Folders.png)
+![Project and plugin folders](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/Folders.PNG)
