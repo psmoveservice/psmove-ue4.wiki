@@ -47,6 +47,7 @@ For example, using the default blank project...
 * When the Cube is selected, click on the Blueprint/Add Script button.
     * At this point, the camera will turn on and the controller will flash.
 * Edit the blueprint as in the image below
+    * Click the `Event Graph` tab.
     * On the left of the blueprint editor, click on the PSMove component to select it.
     * On the right of the blueprint editor, click on the + next to the event you want to use, e.g., On Data Updated event.
     * Create a node for Set Actor Location and Rotation
