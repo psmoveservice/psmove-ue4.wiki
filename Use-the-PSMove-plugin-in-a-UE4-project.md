@@ -12,11 +12,12 @@ If you already have a C++-based project, skip to step 3.
 
 1. Launch the Unreal Editor
     * I typically do it from the "Epic Games Launcher"
-1. Create a New Project
-    * It must be a C++ project
-    * Use the "Basic Code" template
-    * No Starter Content
-    * Make a note of where it is storing the project. e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject`
+1. Create a New Project (1)
+    * It must be a C++ project (2)
+    * Use the "Basic Code" template (3)
+    * No Starter Content (4)
+    * Make a note of where it is storing the project (5). e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject`
+    * Create the project (6)
     * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and the editor.
 1. Close the IDE (and save changes if asked).
 1. Add the plugin
