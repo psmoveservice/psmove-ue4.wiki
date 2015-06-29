@@ -4,7 +4,7 @@ You will need an IDE that works with UE4. In Mac this is XCode (use App Store), 
 
 If you wish to use Git to stay synchronized with this repository then you will need to install Git too. This is optional and instead you may download the Plugin in zip form (see **Notes** below). I leave it up to you to learn about Git if you so choose.
 
-You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)).
+You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)). These instructions were tested with version 4.8.1
 
 ## Installing the plugin in a new project
 
@@ -12,22 +12,22 @@ If you already have a C++-based project, skip to step 3.
 
 1. Launch the Unreal Editor
     * I typically do it from the "Epic Games Launcher"
-2. Create a New Project
+1. Create a New Project
     * It must be a C++ project
     * Use the "Basic Code" template
     * No Starter Content
-    * Make a note of where it is storing the project
-    * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and debug the editor.
-    * Leave the editor open for now.
-3. Add the plugin
-    * In your project directory, add a 'Plugins' folder.
+    * Make a note of where it is storing the project. e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject`
+    * This will probably open the IDE (Visual Studio for Windows, XCode for Mac) and the editor.
+1. Close the IDE.
+1. Add the plugin
+    * In your project directory (noted above), add a 'Plugins' folder. e.g., `C:\Users\<username>Documents\Unreal Projects\MyProject\Plugins`
     * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See **Notes** below.
-4. Refresh your code project.
+1. Refresh your code project.
     * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file and choose `Generate Visual Studio Project files`.
     * In Mac, still in the editor, click on File->"Refresh XCode Project"
-5. Rebuild your project
+`. Rebuild your project
     * In Mac, close the editor.
-    * In Mac, in XCode, make sure the change the build target from iOS to Desktop>DevelopmentEditor
+    * In Mac, in XCode, make sure the change the build target to Desktop>DevelopmentEditor
     * Build/Debug the project. This will launch the editor.
 
 ## Setting the PSMove component in the editor
@@ -38,9 +38,9 @@ For example, using the default blank project...
     * Scale it to about 0.05, 0.2, 0.03
     * Make the cube movable
 * To the cube, add a PSMove component.
-    * At this point, you can specify the PSMove ID (controller number), or you can do it from Blueprints later.
+    * At this point, you can specify the PSMove ID (controller number), otherwise you can do it from Blueprints later.
 * When the Cube is selected, click on the Blueprint/Add Script button.
-    * At this point, the camera will turn on and the controller will flash to set its brightness.
+    * At this point, the camera will turn on and the controller will flash.
     * Make sure the controller is on and in view of the camera. I find it works best from about 1 m away.
 * Edit the blueprint as in the image below
     * On the left of the blueprint editor, click on the PSMove component to select it.
@@ -65,4 +65,7 @@ Two options:
 2. Download the zip
     * At the bottom of the right column in the main [repository page](https://github.com/cboulay/psmove-ue4) there is a button to "Download ZIP". Click on that and download the file somewhere.
     * Extract the 'psmove-ue4-master' folder into your project\Plugins\ directory.
-    * Rename the folder to `PSMovePlugin`
+    * Rename the folder to `PSMovePlugin`.
+    * See below example.
+
+![Project and plugin folders](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/folders.png)
