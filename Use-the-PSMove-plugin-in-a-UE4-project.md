@@ -25,7 +25,7 @@ If you already have a C++-based project, skip to step 3.
     * In your project directory (noted above), add a 'Plugins' folder. e.g., `C:\Users\<username>Documents\Unreal Projects\MyProject\Plugins`
     * Download this repository into the Plugins folder. Rename the folder created from this repository as 'PSMovePlugin'. See **Notes** below.
 1. Refresh your code project.
-    * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file (e.g., C:\Users\<username>\Documents\Unreal Projects\MyProject\MyProject.uproject`) and choose `Generate Visual Studio Project files`.
+    * In Windows, close the editor. In the project folder, right click on the `<projectname>.uproject` file (e.g., `C:\Users\<username>\Documents\Unreal Projects\MyProject\MyProject.uproject`) and choose `Generate Visual Studio Project files`.
     * In Mac, still in the editor, click on File->"Refresh XCode Project"
     * In Mac, close the editor.
 1. Build the project.
