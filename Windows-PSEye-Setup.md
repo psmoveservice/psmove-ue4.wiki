@@ -47,4 +47,4 @@ Your device manager should update. You should now have a new category called "li
 
 In this repository's `Binaries\Win64` folder you should find a program called `ps3eye_sdl.exe`. If your camera is setup properly then this should show you the images from the camera at 320x240@~187Hz
 
-If you have the PSMove controller paired and connected then please try test_fusion.
+If you have the PSMove controller paired and connected then please try test_fusion. If you find you are getting poor tracking then you can try starting test_fusion with additional command-line parameters for r, g, b colour of the sphere. For example, in rooms with bluish fluorescent lighting, you might try a red sphere: `test_fusion 255 0 0`
