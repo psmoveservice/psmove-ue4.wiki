@@ -6,7 +6,7 @@ If you wish to use Git to stay synchronized with this repository then you will n
 
 You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)). These instructions were tested with version 4.8.1
 
-NOTE: As of right now this plugin requires some changes to the UE4 editor that have not been merged upstream. That means you have to download and build my branch of the UnrealEngine. `git clone -b ihmd_baseOffset --single-branch https://github.com/cboulay/UnrealEngine.git`. Then follow the instructions in the [README](https://github.com/cboulay/UnrealEngine.git) to setup your build.
+**NOTE**: As of right now this plugin requires some changes to the UE4 editor that have not been merged upstream. That means you have to download and build my branch of the UnrealEngine. `git clone -b ihmd_baseOffset --single-branch https://github.com/cboulay/UnrealEngine.git`. Then follow the instructions in the [README](https://github.com/cboulay/UnrealEngine.git) to setup your build.
 
 ## Installing the plugin in a new project
 
