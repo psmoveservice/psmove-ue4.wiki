@@ -1,12 +1,18 @@
-Getting the PSMove controller to pair and connect on Windows has traditionally been very difficult.
-There has been a lot of progress recently in improving this process, but it is not yet streamlined.
+#Overview
+Fair warning: This is probably the most frustrating phase of setup for psmove controller. Fortunately, once you get the controller paired and tracking settings correct, the tracking experience is usually pretty stable.
 
-Plug the controller into the computer via USB.
-Run `Binaries\Win64\psmovepair.exe`. This will write the computer's Bluetooth address to the controller but will ultimately fail in establishing the connection. Follow the on-screen instructions but you will be pressing Ctrl+C before the LED is solidly lit.
+#Install Bluetooth Adapter
+1. Plug in the ASUS-BT400
+2. Let windows recognize it
+3. Install the bluetooth driver that comes on the CD
+4. There should be a bluetooth icon that shows up on your task tray
+
+#Pairing Controller
+Getting the PSMove controller to pair and connect on Windows has traditionally been very difficult. There has been a lot of progress recently in improving this process, but it is not yet streamlined.
+
+Plug the controller into the computer via the mini-USB cable. Run `Binaries\Win64\psmovepair.exe`. This will write the computer's Bluetooth address to the controller but will ultimately fail in establishing the connection. Follow the on-screen instructions but you will be pressing Ctrl+C before the LED is solidly lit.
 
 Then run `Binaries\Win64\psmove-pair-win.exe` to complete the pairing process and to attempt connection. During this process you will have to press the PS button on the front of the controller (3-10 times) until the program reports pairing successful. You should now be able to unplug the controller from the USB port and remain connected by bluetooth. In the future, when you turn on your computer it should not be necessary to run either of these applications again. You should just have to press the PS button on the controller and it will be connected.
-
-Here is the output on my computer:
 
 ```
 ==== Looking for Bluetooth radios ====
@@ -82,15 +88,38 @@ Device: (1)  00:06:f7:97:32:e8  Motion Controller
 device #1: Move Motion Controller detected
 ```
 
-Some users report difficulty connecting their controllers or keeping their controllers connected. This may be due to specific Bluetooth dongles. I use an [ASUS BT400](http://www.amazon.com/ASUS-USB-Adapter-Bluetooth-USB-BT400/dp/B00DJ83070/) and have never had any problems. Others report that Belkin dongles work well too.
+#Magnetometer Calibration
+1. Launch `Binaries\Win64\magnetometer_calibration.exe`
+2. Spin the controller around until the calibration number is 250+
+3. Press the move button to close and save the calibration file
+4. Calibration file will be saved to `C:\Users\<username>\AppData\Roaming\.psmoveapi\xx_xx_xx_xx_xx_xx.magnetometer.csv`
 
-Once paired and connected, run `Binaries\Win64\magnetometer_calibration.exe` and follow the onscreen instructions. If this works then your controller is paired and connected successfully.
+#Testing PSMove Calibration
+1. Launch `Binaries\Win64\test_calibration.exe`
+2. You should see a spew of accelerometer and gyro data on the x, y, and z axis in units of 'g'
+```
+A: -0.07  1.05  0.01 G:   0.00   0.00   0.31
+A: -0.07  1.05  0.01 G:   0.00   0.00   0.42
+A: -0.07  1.05  0.01 G:   0.00  -0.00   0.08
+...
+```
 
-Try running `Binaries\Win64\test_tracker.exe` to verify that the camera and LED are working together.
+#Testing Tracking
+Launching `Binaries\Win64\test_opengl.exe` will bring up a video feed with the exposure setting _hopefully_ turned down such that all you see is a colored blob corresponding to the end of the controller.   
 
+![](https://raw.githubusercontent.com/PolyarcGames/psmove-ue4/master/wiki_pics/TrackingTest.jpg)
 
-# Notes
+If tracking isn't stable using this app, then you will get garbage tracking in Unreal. Poor tracking here is usually caused by one of two issues.
 
-Holding the controller's PS button for 10 seconds does not seem to trigger a disconnect in Windows. If you try to run any PSMove applications after you have disconnected in this way then they will identify a PSMove controller is connected and will proceed to run but will eventually fail. The easiest way to fix this is to reboot; maybe restarting the bluetooth service also works.
+1. Bad cached camera configuration values in `C:\Users\<username>\AppData\Roaming\.psmoveapi`
+2. Excessively bright spots in the camera frame, usually causes by sun reflecting off of your desk if you are near a window.
 
-This doesn't seem to work on Windows 8.0, but does on Windows 8.1. You should upgrade anyway, 8.1 has a much better interface than 8.0
+In either case, try deleting the following files from `C:\Users\<username>\AppData\Roaming\.psmoveapi`:
+* colormapping.dat
+* PSEye_backup.ini
+* PSEye_backup_win.ini
+
+Then delete the the `HKEY_CURRENT_USER\Software\PS3EyeCamera` registry key and restart `test_tracker.exe`. This should reset the camera tracking settings to defaults. If bright spots persist, try reducing the lighting in the field of view of the camera.
+
+#Attribution
+This wiki page is a collaboration between @cboulay and @PolyarcGames .
