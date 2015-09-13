@@ -4,9 +4,11 @@ You will need an IDE that works with UE4. In Mac this is XCode (use App Store), 
 
 If you wish to use Git to stay synchronized with this repository then you will need to install Git too. This is optional and instead you may download the Plugin in zip form (see **Notes** below). I leave it up to you to learn about Git if you so choose.
 
-You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)). These instructions were tested with version 4.8.1
+You need the Unreal Editor (click on Get Unreal on [this page](https://www.unrealengine.com/what-is-unreal-engine-4)). Unreal Editor >= 4.9 is required.
 
-**NOTE**: As of right now this plugin requires some changes to the UE4 editor that have not been merged upstream. That means you have to download and build my branch of the UnrealEngine. `git clone -b ihmd_baseOffset_promoted --single-branch https://github.com/cboulay/UnrealEngine.git`. Then follow the instructions in the [README](https://github.com/cboulay/UnrealEngine.git) to setup your build.
+## Testing out my demo project
+
+See [SimpleUE4PSMove](https://github.com/cboulay/SimpleUE4PSMove)
 
 ## Installing the plugin in a new project
 
@@ -36,31 +38,6 @@ If you already have a C++-based project, skip to step 3.
     * Build & Debug the project (Windows: Press F5). This will launch the debug editor.
 
 Assuming the project builds correctly, it should no longer be necessary to build and debug the project, unless you are making changes to C++ code.
-
-## Setting the PSMove component in the editor
-
-For example, using the default blank project...
-
-* Create a cube
-    * Scale it to about 0.05, 0.2, 0.03
-    * Make the cube movable
-* To the cube, add a PSMove component.
-    * Click on the green `+Add Component` button, type PSMove to search for it, then select the PSMove component.
-    * At this point, you can click on the added PSMove component to specify the PSMove ID (controller number), otherwise you can do it from Blueprints later.
-* Make sure both the PSMove controller and the PSEye camera are on, and the PSMove controller is in view of the camera.
-* When the Cube is selected, click on the Blueprint/Add Script button.
-    * At this point, the camera will turn on and the controller will flash.
-* Edit the blueprint as in the image below
-    * Click the `Event Graph` tab.
-    * On the left of the blueprint editor, click on the PSMove component to select it.
-    * On the right of the blueprint editor, click on the + next to the event you want to use, e.g., On Data Updated event.
-    * Create a node for Set Actor Location and Rotation
-    * Connect the event Location to the Actor Location, and the event Rotation to the Actor Rotation. Also wire up the execution points.
-    * I recommend setting the offset around +5, 0, -5. Then, when using an HMD, reset when the sphere is on the bottom middle face of the HMD.
-* Compile, save, Play!
-
-![BP example](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/bp.png)
-
 
 ## Notes
 
