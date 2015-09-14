@@ -39,6 +39,18 @@ If you already have a C++-based project, skip to step 3.
 
 Assuming the project builds correctly, it should no longer be necessary to build and debug the project, unless you are making changes to C++ code.
 
+## Using the PSMove component in the default map
+
+* Drag an empty actor object into the scene then place it at 40,0,100.
+* Rename to "Controller"
+* Click on the blue `Blueprint/Add Script` button, and then `Create Blueprint`
+* Replace the `Default Scene Root` with a `MotionController` component.
+* Add a `PSMove` component as a child of `MotionController`
+* Add a `Scene` component as a child of `MotionController`
+* Add a `Sphere` static as a child of the `Scene` component. Scale it to 0.045, 0.045, 0.045
+* Add a `Cube` static mesh as a child of the `Scene` component. Scale it to 0.2, 0.05, 0.03, transform to -12,0,0
+* TODO: wiring up blueprints
+
 ## Notes
 
 ### Getting the plugin files into your project
