@@ -67,7 +67,7 @@ Wire up the BluePrint as in the following diagram to get the following features:
 * The controller vibrates when the trigger is held
 * The actor disappears when tracking is lost.
 
-![PSMoveBluePrint](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/PSMoveBluePrint.PNG)
+![PSMoveBluePrint](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/PSMoveBluePrint.png)
 
 
 ## Notes
