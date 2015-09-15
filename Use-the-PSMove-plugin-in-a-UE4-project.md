@@ -54,7 +54,21 @@ Assuming the project builds correctly, it should no longer be necessary to build
 * Open the viewport
     * On the left select the sphere and on the right scale the sphere to 0.045, 0.045, 0.045
     * Select the rectangle component, locate it to -10,0,0 and scale it to 0.15, 0.03, 0.02
-* TODO: wiring up blueprints
+* Ensure that both the MotionController component and PSMove component have the same Player Index (0) and Hand (Right).
+
+At this point you should have an object that moves around the player under PSMove control.
+
+### Optional
+
+Wire up the BluePrint as in the following diagram to get the following features:
+
+* Circle button cycles through tracking colours
+* Move button resets yaw (and position if not using HMD)
+* The controller vibrates when the trigger is held
+* The actor disappears when tracking is lost.
+
+![PSMoveBluePrint](https://github.com/cboulay/psmove-ue4/blob/master/wiki_pics/PSMoveBluePrint.PNG)
+
 
 ## Notes
 
