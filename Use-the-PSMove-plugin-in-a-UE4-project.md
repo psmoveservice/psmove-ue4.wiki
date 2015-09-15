@@ -43,12 +43,17 @@ Assuming the project builds correctly, it should no longer be necessary to build
 
 * Drag an empty actor object into the scene then place it at 40,0,100.
 * Rename to "Controller"
+* Click on Add Component then select a "Motion Controller" component. (Only available with UE >= 4.9)
+* Replace the default root component with the MotionController component.
+* As a child of the MotionController component, add:
+    * A PSMove component (Only available if this plugin is installed correctly)
+    * A scene component. As a child of the scene component, add
+        * A Sphere (static mesh)
+        * A Cube (static mesh)
 * Click on the blue `Blueprint/Add Script` button, and then `Create Blueprint`
-* Replace the `Default Scene Root` with a `MotionController` component.
-* Add a `PSMove` component as a child of `MotionController`
-* Add a `Scene` component as a child of `MotionController`
-* Add a `Sphere` static as a child of the `Scene` component. Scale it to 0.045, 0.045, 0.045
-* Add a `Cube` static mesh as a child of the `Scene` component. Scale it to 0.2, 0.05, 0.03, transform to -12,0,0
+* Open the viewport
+    * On the left select the sphere and on the right scale the sphere to 0.045, 0.045, 0.045
+    * Select the rectangle component, locate it to -10,0,0 and scale it to 0.15, 0.03, 0.02
 * TODO: wiring up blueprints
 
 ## Notes
