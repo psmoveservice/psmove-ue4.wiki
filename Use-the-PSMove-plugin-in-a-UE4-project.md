@@ -39,7 +39,7 @@ If you already have a C++-based project, skip to step 3.
 
 Assuming the project builds correctly, it should no longer be necessary to build and debug the project, unless you are making changes to C++ code.
 
-## Using the PSMove component in the default map
+## Using the PSMove component in a new project
 
 * Drag an empty actor object into the scene then place it at 40,0,100.
 * Rename to "Controller"
