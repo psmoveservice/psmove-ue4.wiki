@@ -10,4 +10,4 @@ That's it. You are connected. In the future (i.e., after reboot) you should not 
 
 Run `Binaries\Mac\magnetometer_calibration`. Note that during the second phase of the magnetometer calibration, the controller must be standing upright, with the sphere pointing up toward the ceiling/sky.
 
-Test that the controller and camera are working together by running `Binaries\Mac\test_tracker`
+Test that the controller and camera are working together by running `Binaries\Mac\test_tracker` and `Binaries\Mac\test_opengl`.
