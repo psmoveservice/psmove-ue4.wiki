@@ -91,8 +91,10 @@ device #1: Move Motion Controller detected
 #Magnetometer Calibration
 1. Launch `Binaries\Win64\magnetometer_calibration.exe`
 2. Spin the controller around until the calibration number is 250+
-3. Press the move button to close and save the calibration file
-4. Calibration file will be saved to `C:\Users\<username>\AppData\Roaming\.psmoveapi\xx_xx_xx_xx_xx_xx.magnetometer.csv`
+3. Put the controller base on a flat surface with the sphere pointing straight up.
+4. Press the move button to start the second phase of the calibration.
+5. Press the move button to close and save the calibration file
+6. Calibration file will be saved to `C:\Users\<username>\AppData\Roaming\.psmoveapi\xx_xx_xx_xx_xx_xx.magnetometer.csv`
 
 #Testing PSMove Calibration
 1. Launch `Binaries\Win64\test_calibration.exe`
